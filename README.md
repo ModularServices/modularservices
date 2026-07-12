@@ -1,6 +1,6 @@
 # Welcome
 
-I’ve been a student of the programming for 30 years. Fascinated by Computer Science and, above all, Mathematics.
+I entered the world of programming over 30 years ago, back in the days of QBasic on MS-DOS. Fascinated by Computer Science and, above all, Mathematics.
 
 I enjoy modeling real-world problems and building the pieces of the puzzle. That’s me.
 
