@@ -2,7 +2,7 @@
 
 I entered the world of programming over 30 years ago, back in the days of QBasic on MS-DOS. Fascinated by Computer Science and, above all, Mathematics.
 
-I've programmed in C, C++, Object Pascal, PHP, Assembly, JavaScript, C#, Java and I enjoy modeling real-world problems and building the pieces of the puzzle. That’s me.
+I've programmed in C, C++, Object Pascal, PHP, Assembly, JavaScript, C#, Java, Python and I enjoy modeling real-world problems and building the pieces of the puzzle. That’s me.
 
 **Some of my favorite quotes**
 
